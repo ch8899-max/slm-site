@@ -23,4 +23,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.std-living.com/"/>
   </url>
 
+  <url>
+    <loc>https://www.std-living.com/privacy/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.std-living.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.std-living.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.std-living.com/privacy/"/>
+  </url>
+
+  <url>
+    <loc>https://www.std-living.com/en/privacy/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.std-living.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.std-living.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.std-living.com/privacy/"/>
+  </url>
+
 </urlset>
